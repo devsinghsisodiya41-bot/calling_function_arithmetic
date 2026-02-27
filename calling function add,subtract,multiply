@@ -1,0 +1,28 @@
+def calculate(x, y):
+    ans = sum(x, y)
+    print("my sum is", ans)
+
+    res = subtract(ans, y)
+    print("my subtract is", res)
+
+    multiply(res, x)
+
+def sum(x, y):
+    ans = x + y
+    return ans
+
+def subtract(ans, y):
+    res = ans - y
+    return res
+
+def multiply(res, x):
+    ans = res * x
+    print("my multiply is", ans)
+
+def main():
+    x = int(input("Enter the value of x: "))
+    y = int(input("Enter the value of y: "))
+    calculate(x, y)
+
+if __name__ == "__main__":
+    main()
