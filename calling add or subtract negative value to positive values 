@@ -1,0 +1,20 @@
+def sum(x, y):
+    val = x + y
+    return val
+
+def subtract(x, y):
+    num = abs(x - y)
+    print("my subtract is", num)
+
+def calculate(x, y):
+    val = sum(x, y)
+    print("my sum", val)
+    subtract(x, y)
+
+def main():
+    x = int(input("enter the value of x"))
+    y = int(input("enter the value of y"))
+    calculate(x, y)
+
+if __name__ == "__main__":
+    main()
